@@ -31,7 +31,7 @@ A main branch with multi-folder repository of lightweight, framework-free web ap
   
 ####  [Crust Crusaders — Restaurant Ordering System](https://github.com/ashxr21/Crust-Crusaders)
 A multi-class console application built in **Java** to model end-to-end restaurant ordering, billing, and receipt generation.
-* **OOP Architecture:** Structured across six dedicated classes (`Restaurant`, `MenuItem`, `Order`, `Customer`, `Receipt`, `Main`) applying object aggregation and `ArrayList` state management.
+* **OOP Architecture:** Structured across six dedicated classes (`Restaurant`, `MenuItem`, `Order`, `Customer`, `Receipt`, `MainResto`) applying object aggregation and `ArrayList` state management.
 * **Core Logic:** Handles dynamic cart updates, subtotal/tax/change calculations, and formatted terminal receipts.
 
 ####  [Python Practice & Coursework](https://github.com/ashxr21/Practice-Python)
