@@ -28,6 +28,11 @@ A main branch with multi-folder repository of lightweight, framework-free web ap
 * **Spendly — Expense Tracker** (`Spendly` folder): Real-time personal finance dashboard with income/expense logging, category spending breakdowns, and monthly budget tracking.
 * **CityBank — Digital Banking UI** (`City-Bank` folder): Interactive banking simulation featuring live balance updates, deposit/withdrawal validation, and transaction logs.
 * **Omni Web Calculator** (`Omni-Calc` folder): Arithmetic calculator supporting chained operations, decimals, and input edge-case protection.
+  
+####  [Crust Crusaders — Restaurant Ordering System](https://github.com/ashxr21/Crust-Crusaders)
+A multi-class console application built in **Java** to model end-to-end restaurant ordering, billing, and receipt generation.
+* **OOP Architecture:** Structured across six dedicated classes (`Restaurant`, `MenuItem`, `Order`, `Customer`, `Receipt`, `Main`) applying object aggregation and `ArrayList` state management.
+* **Core Logic:** Handles dynamic cart updates, subtotal/tax/change calculations, and formatted terminal receipts.
 
 ####  [Python Practice & Coursework](https://github.com/ashxr21/Practice-Python)
 A hands-on repository tracking my Python coursework and mini experiments, ranging from core programming logic and data handling to small automation and problem-solving scripts.
