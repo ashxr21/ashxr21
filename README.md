@@ -76,6 +76,6 @@ A hands-on repository tracking my Python coursework and mini experiments, rangin
 ---
 ###  Connect With Me
 
-* **LinkedIn:** [linkedin.com/in/AsherSapurna](www.linkedin.com/in/asher-sapurna-2ab12b3bb)
+* **LinkedIn:** [linkedin.com/in/AsherSapurna](https://www.linkedin.com/in/asher-sapurna-2ab12b3bb)
 * **Email:** ashersapurna21@gmail.com
 ---
