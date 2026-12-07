@@ -7,6 +7,13 @@ Today, I'm actively exploring **Cloud Engineering, Data Analysis, and Cybersecur
 
 ---
 
+###  Education
+
+**Bachelor of Science in Computer Science**  
+New Era University  
+2025 – Present
+
+---
 ###  Current Academic Focus
 
 * **Relational Databases & MySQL:** Studying database design, normalization, entity-relationship modeling, and writing structured SQL queries.
