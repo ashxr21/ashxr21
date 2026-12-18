@@ -74,6 +74,7 @@ A hands-on repository tracking my Python coursework and mini experiments, rangin
 ![Eclipse](https://img.shields.io/badge/Eclipse%20IDE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![Lucidchart](https://img.shields.io/badge/Lucidchart-F04723?style=for-the-badge&logo=lucid&logoColor=white)
 ![Jaspersoft Studio](https://img.shields.io/badge/Jaspersoft%20Studio-0075C9?style=for-the-badge)
+![SSMS 22](https://img.shields.io/badge/SSMS%2022-4A7C59?style=for-the-badge&logoColor=white)
 
 **Workflow & AI Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
