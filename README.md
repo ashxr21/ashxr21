@@ -2,7 +2,7 @@
 
 A Sophomore **Computer Science** student with a flair for coding and database management. My journey in tech started when I entered the BSCS program, where I discovered that I thrive on tackling complex problems and crafting clean, reliable solutions.
 
-Today, I'm actively exploring **Cloud Engineering, Data Analysis, and Cybersecurity**. While I build full-stack academic projects when needed, my main curiosity lies in how systems scale, how data tells stories, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills through coursework while experimenting across cloud, data, and security fundamentals.
+Today, I'm actively exploring **Cloud Engineering, Data Scienc, and Cybersecurity**. While I build full-stack academic projects when needed, my main curiosity lies in how systems scale, how data tells stories, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills through coursework while experimenting across cloud, data, and security fundamentals.
 
 
 ---
