@@ -2,7 +2,7 @@
 
 A Sophomore **Computer Science**, my journey in tech started in the BSCS program, where I realized I enjoy breaking down complex technical problems and understanding how systems work under the hood.
 
-Today, my main focus is on **Cloud Engineering, Networking, and Cybersecurity**. While I build full-stack, frontend, and console projects as part of my coursework, what genuinely drives me is understanding how systems scale, how networks connect and communicate, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills alongside cloud, networking, and security fundamentals.
+Today, my main focus is on **Cloud Engineering, Networking, and Cybersecurity**. While I build full-stack, and console projects as part of my coursework, what genuinely drives me is understanding how systems scale, how networks connect and communicate, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills alongside cloud, networking, and security fundamentals.
 
 ---
 
