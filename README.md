@@ -1,9 +1,8 @@
 # Hi there, I'm Asher Sapurna 👋
 
-A Sophomore **Computer Science** student with a flair for coding and database management. My journey in tech started when I entered the BSCS program, where I discovered that I thrive on tackling complex problems and crafting clean, reliable solutions.
+A Sophomore **Computer Science**, my journey in tech started in the BSCS program, where I realized I enjoy breaking down complex technical problems and understanding how systems work under the hood.
 
-Today, I'm actively exploring **Cloud Engineering, Networking, and Cybersecurity**. While I build full-stack, frontend, and console academic projects when needed, my main curiosity lies in how systems scale, how networks connect and communicate, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills through coursework while experimenting across cloud, networking, and security fundamentals.
-
+Today, my main focus is on **Cloud Engineering, Networking, and Cybersecurity**. While I build full-stack, frontend, and console projects as part of my coursework, what genuinely drives me is understanding how systems scale, how networks connect and communicate, and how infrastructure stays secure. Right now, I'm sharpening my **Python** skills alongside cloud, networking, and security fundamentals.
 
 ---
 
