@@ -16,7 +16,7 @@ New Era University
 ###  Current Academic Focus
 
 * **Relational Databases & MySQL:** Studying database design, normalization, entity-relationship modeling, and writing structured SQL queries.
-* **Data Analysis & Reporting:** Designing structured business intelligence reports and transforming database queries into visual insights using **Jaspersoft Studio**.
+* **Data Analysis/Science & Reporting:** Designing structured business intelligence reports and transforming database queries into visual insights using **Jaspersoft Studio**.
 
 #### [Hope, Inc. ERP System](https://github.com/ashxr21/wonderpets)
 **Role: Scrum Master & Backend Developer**
